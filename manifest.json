@@ -1,6 +1,7 @@
 {
   "name": "فرصة",
   "short_name": "فرصة",
+  "description": "منصة متكاملة للوظائف وفرص العمل في العراق",
   "start_url": "/",
   "display": "standalone",
   "background_color": "#ffffff",
